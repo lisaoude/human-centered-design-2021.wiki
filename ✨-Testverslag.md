@@ -3,7 +3,7 @@
 </br>  
 
 #### Vorige
-[📓 Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/5.-%F0%9F%93%93-Test-1-_-Notulen)
+[📓 Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%93-Notulen)
 
 ---
 
