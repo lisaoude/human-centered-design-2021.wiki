@@ -1,9 +1,5 @@
 [🏠 Home](https://github.com/lisaoude/human-centered-design-2021/wiki)  
 
-</br>  
-
-[2. 🧪 Test 1 _ Wat gaan we testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/2.-%F0%9F%A7%AA-Test-1-_-Wat-gaan-we-testen%3F)   
-
 ---
 
 ## Vragen over de opdracht
@@ -64,3 +60,7 @@
 - Wat gebeurt er met interactieve/geanimeerde grafieken als je deze wilt  bekijken/uitlezen met een screen reader  
   - Sergio  
 
+---
+
+#### Volgende
+[Wat gaan we testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-gaan-we-testen%3F)
