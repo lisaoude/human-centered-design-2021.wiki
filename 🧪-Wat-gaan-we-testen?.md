@@ -3,7 +3,7 @@
 </br>  
 
 #### Vorige
-[1. ❓ Welke vragen leven er voorafgaand aan het testen ?](https://github.com/lisaoude/human-centered-design-2021/wiki/1.-%E2%9D%93-Welke-vragen-leven-er-voorafgaand-aan-het-testen-%3F)  
+[❓ Welke vragen leven er voorafgaand aan het testen ?](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9D%93-Welke-vragen-leven-er-voorafgaand-aan-het-testen-%3F)  
 
 ---
 
@@ -41,4 +41,4 @@
 ---
 
 #### Volgende
-[3. 🔍 Test 1 _ Onderzoek inzichten](https://github.com/lisaoude/human-centered-design-2021/wiki/3.-%F0%9F%94%8D-Test-1-_-Onderzoek-inzichten)
+[🔍 Onderzoek inzichten](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%94%8D-Onderzoek-inzichten)
