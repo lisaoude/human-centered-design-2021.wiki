@@ -3,7 +3,7 @@
 </br>  
 
 #### Vorige
-[4. 📝 Test 1 _ Testplan](https://github.com/lisaoude/human-centered-design-2021/wiki/4.-%F0%9F%93%9D-Test-1-_-Testplan)
+[📝 Testplan](https://github.com/lisaoude/human-centered-design-2021/wiki/4.-%F0%9F%93%9D-Testplan)
 
 ---
 
@@ -138,4 +138,4 @@ Passief / bekijken / lezen → telefoon
 ---
 
 #### Volgende
-[6. ✨ Test 1 _ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/6.-%E2%9C%A8-Test-1-_-Testverslag)
+[✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag)
