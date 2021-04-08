@@ -3,7 +3,7 @@
 </br>  
 
 #### Vorige
-[📝 Testplan](https://github.com/lisaoude/human-centered-design-2021/wiki/4.-%F0%9F%93%9D-Testplan)
+[📝 Testplan](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%9D-Testplan)
 
 ---
 
