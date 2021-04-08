@@ -3,7 +3,7 @@
 </br>  
 
 #### Vorige
-[❓ Welke vragen leven er voorafgaand aan het testen ?](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9D%93-Welke-vragen-leven-er-voorafgaand-aan-het-testen-%3F)  
+[❓ Welke vragen leven er voorafgaand aan het testen ?](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9D%93-Welke-vragen-leven-er-voorafgaand-aan-het-testen%3F)  
 
 ---
 
