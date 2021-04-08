@@ -3,7 +3,7 @@
 </br>  
 
 #### Vorige
-[3. 🔍 Test 1 _ Onderzoek inzichten](https://github.com/lisaoude/human-centered-design-2021/wiki/3.-%F0%9F%94%8D-Test-1-_-Onderzoek-inzichten) 
+[🔍 Onderzoek inzichten](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%94%8D-Onderzoek-inzichten) 
 
 ---
 
@@ -69,4 +69,4 @@ Onder het kopje ‘Cases’ staan alle andere links (voor de testen). Bovenaan d
 ---
 
 #### Volgende
-[5. 📓 Test 1 _ Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/5.-%F0%9F%93%93-Test-1-_-Notulen)
+[📓 Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%93-Notulen)
