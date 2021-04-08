@@ -3,7 +3,7 @@
 </br>  
 
 #### Vorige
-[2. 🧪 Test 1 _ Wat gaan we testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/2.-%F0%9F%A7%AA-Test-1-_-Wat-gaan-we-testen%3F)  
+[🧪 Wat gaan we testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-gaan-we-testen%3F)  
 
 ---
 
@@ -135,4 +135,4 @@ How screen readers navigate data tables - Tink - Léonie Watson. (2020, 28 septe
 ---
 
 #### Volgende
-[4. 📝 Test 1 _ Testplan](https://github.com/lisaoude/human-centered-design-2021/wiki/4.-%F0%9F%93%9D-Test-1-_-Testplan)
+[📝 Testplan](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%9D-Testplan)
