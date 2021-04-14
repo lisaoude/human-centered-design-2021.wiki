@@ -9,7 +9,7 @@
 
 ## Wat is er gebeurd?
 - Al voordat er echt vragen waren gesteld werd al duidelijk hoe lastig het voor Roger is om te begrijpen dat er precies gebeurt op het beeld. Iedereen heeft zich even voorgesteld, maar omdat Roger hier geen beeld van heeft brengt dit verwarring.
-- Eerst vragen gesteld → zie [Testplan](https://github.com/lisaoude/human-centered-design-2021/wiki/4.-%F0%9F%93%9D-Test-1-_-Testplan) & [Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/5.-%F0%9F%93%93-Test-1-_-Notulen)  
+- Eerst vragen gesteld → zie [Testplan](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%9D-Testplan) & [Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%93-Notulen)  
 - Vervolgens een linkje gestuurd waarop alle testen verzameld waren en deze met Roger doorgelopen
 - Roger gebruikt een combinatie van toetsenbord, muis en screen reader
 - Inhoud van de tabellen wordt niet opgelezen door Supernova
