@@ -127,8 +127,6 @@ Passief / bekijken / lezen → telefoon
 
 
 ### Handige links vanuit Roger:
-- https://www.visio.org/home/over-visio/maatschappelijke-betrokkenheid/spreekbeurt-en-werkstuk/gebruik-een-ervarings-app/
-- https://www.bartimeus.nl/nieuws/zien-app-12-weer-beschikbaar
 - https://www.bartimeus.nl/
 - https://www.visio.org/home/
 
