@@ -7,6 +7,12 @@
 - [✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag)
 
 ## Week 2
-- [🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F)
+- [🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%232)
+- [📓 Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%93-Notulen-%232)
+- [✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag-%232)
 
 ## Week 3
+- [🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%233)
+- [📓 Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%93-Notulen-%233)
+- [✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag-%233)
+
