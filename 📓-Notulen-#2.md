@@ -23,7 +23,7 @@ Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzicht
 - Roger raakt gefrustreerd als hij niet precies weet hoe het werkt, aansturen met stem lijkt hem ook erg interessant. Roger wilt graag begrijpen hoe het hoort te zijn, op de manier hoe het bedacht is.
 - Screenreader loopt ook wel eens vast
 - Het is een combinatie van leren de screenreader beter te gebruiken & inzien dat het probleem niet bij hem ligt 
-- Inhoudsopgave etc. Wij kunnen zien hoe lang een pagina is en kijken of we wel zin hebben om dat hele stuk te lezen. Roger kan dit niet. Een soort samenvatting (<summary>) met daarin informatie over een artikel. Auteur. Kopjes. Wat is het. Hoe lang duurt het. Wellicht: klik op spatie om door te gaan naar het volgende kopje.
+- Inhoudsopgave etc. Wij kunnen zien hoe lang een pagina is en kijken of we wel zin hebben om dat hele stuk te lezen. Roger kan dit niet. Een soort samenvatting (```<summary>```) met daarin informatie over een artikel. Auteur. Kopjes. Wat is het. Hoe lang duurt het. Wellicht: klik op spatie om door te gaan naar het volgende kopje.
 - Focus moet echt op links liggen. Roger’s rechteroog neemt niet veel meer waar, zelfs grote letters niet.
 - Roger’s voorkeur ligt hij het voorlezen, haast non-visueel.
 - Roger bevindt zich nu echt in een tussenfase van kijken (met restvisus) en overstappen naar geheel spraak & geluid.
