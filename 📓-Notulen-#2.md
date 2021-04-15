@@ -1,3 +1,9 @@
+[🏠 Home](https://github.com/lisaoude/human-centered-design-2021/wiki)  
+
+</br>  
+
+#### Vorige
+[🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%232)
 
 ---
 
