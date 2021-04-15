@@ -52,6 +52,8 @@ Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzicht
 
 </br>
 
+---
+
 ### Test Max M
 - Het contrast tussen de kleuren tegen de donkere achtergrond is goed
 - Wij horen helaas niet wat de screenreader aan Roger vertelt
@@ -61,6 +63,8 @@ Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzicht
 - De grote blauwe knop bovenin in het midden vindt Roger toch nog wat lastig te vinden
 
 </br>
+
+---
 
 ### Test Max H
 - Het is direct te zien dat ook hier het inzoomen door de screenreader de lay-out weer erg verschuift 
@@ -76,6 +80,8 @@ Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzicht
 
 </br>
 
+---
+
 ### Test Jochem
 - Hoe wordt het geluid ervaren (werkt het überhaupt):
 - Als Roger op de handleiding klikt, wordt het heeeel langzaam uitgesproken. Maar het werkt verder wel! (Lisa gaat nog even kijken of dit aan windows ligt of aan de screenreader ;) )
@@ -87,6 +93,8 @@ Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzicht
 - Tab lijkt niet goed te werken. Maar met pijltjes kan hij wel door de hele pagina heen navigeren. Hij lijkt erop dat SuperNova het een en ander overruled. 
 
 </br>
+
+---
 
 ### Test Jordy
 Hij weet niet zo goed wanneer hij verspringt. Daardoor raakt hij het overzicht kwijt op de pagina.
@@ -106,6 +114,8 @@ Voorkeur gaat uit naar de versie zonder supernova, hoewel de interpunctie etc oo
 
 </br>
 
+---
+
 ### Test Sergio
 - Doordat alles wordt ingezoomd door supernova, is de layout al erg anders dan bedoeld. 
 - De eerste paar testen lijken niet te werken. Er komt ook geen diagnostisch bericht. 
@@ -117,6 +127,8 @@ Voorkeur gaat uit naar de versie zonder supernova, hoewel de interpunctie etc oo
 - Als het maar half werkt, wordt Roger eerder wat gefrustreerd.
 
 </br>
+
+---
 
 ### Test Sam
 - Doordat alles is ingezoomd, is de tekst niet meer te lezen.
@@ -130,6 +142,8 @@ Voorkeur gaat uit naar de versie zonder supernova, hoewel de interpunctie etc oo
 
 </br>
 
+---
+
 ### Test Inju
 - Inzoomen voegt niet veel toe, omdat Roger zelf al flink ingezoomd staat (waarschijnlijk door SuperNova).
 - Geel valt weer erg bruin uit door de plug in.
@@ -138,3 +152,10 @@ Voorkeur gaat uit naar de versie zonder supernova, hoewel de interpunctie etc oo
 - Geel valt uit naar bruin door de plug in, werkt zowel met als zonder niet fijn
 - Groen is ook goed te zien
 - Roger vindt zijn eigen muis vanuit SuperNova goed werken, die kan hij zelf ook helemaal instellen in SuperNova. 
+
+</br>
+
+---
+
+#### Volgende
+[✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag-%232)
