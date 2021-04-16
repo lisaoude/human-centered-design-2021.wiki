@@ -45,4 +45,4 @@
 ---
 
 #### Volgende
-[**Week 3** - 🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%232)
+[**Week 2** - 🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%232)
