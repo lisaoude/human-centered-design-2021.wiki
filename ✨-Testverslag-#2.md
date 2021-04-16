@@ -13,6 +13,8 @@ Ik heb samen met Roger gekeken naar hoe goed kleuren te zien zijn op basis van c
 
 </br> 
 
+---
+
 ## Wat is de uitkomst?
 
 ### Mijn eigen test
@@ -28,6 +30,8 @@ Uit deze resultaten is op te maken dat een slecht of goed contrast volgens W3C n
 
 </br> 
 
+---
+
 ### Algemeen
 - Alles op de computer van Roger is ontzettend ingezoomd door zijn screenreader die hij standaard gebruikt, waardoor de testen van sommigen haast niet te zien zijn. De graad waarop er wordt ingezoomd is te vergelijk met een 250% ingezoomde Chrome browser.
 - Roger's voorkeur gaat uit naar een toepassing gemaakt voor de laptop (Roger heeft zelf een Windows laptop)'.
@@ -42,10 +46,16 @@ Uit deze resultaten is op te maken dat een slecht of goed contrast volgens W3C n
 
 </br>
 
+---
+
 ## Wat heb ik geleerd?
 - Deze **Dark mode** werkt sowieso super fijn voor Roger
 - Kleuren die hoog scoren op **contrast** volgens de **W3C** werken niet persé goed voor Roger
 - Ook kleuren die laag scoren op **contrast** volgens de **W3C** werken niet persé slecht voor Roger
+
+</br>
+
+---
 
 ## Wat ga ik voor volgende week doen?
 - Prototype maken met:
