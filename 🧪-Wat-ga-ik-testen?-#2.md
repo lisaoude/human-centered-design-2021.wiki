@@ -21,6 +21,14 @@ Hieronder zijn de resultaten van mijn testjes vooraf te zien.
 
 </br>
 
+Uit deze kleuren heb ik vervolgens een selectie gemaakt van 9 kleuren, met daarin kleuren die verschillend scoren volgens de richtlijnen van het W3C - van heel laag tot heel hoog. Deze kleuren ga ik in mijn test testen met Roger.
+
+</br>
+
+![hcd_contrast](https://user-images.githubusercontent.com/57795294/115021177-ed2aa500-9ebb-11eb-8dba-ae91236e654d.png)
+
+</br>
+
 ---
 
 #### Volgende
