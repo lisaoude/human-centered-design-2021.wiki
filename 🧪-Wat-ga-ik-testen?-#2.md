@@ -7,7 +7,7 @@
 
 ---
 
-## Het plam
+## Het plan
 Voor mijn test deze week heb ik besloten om vooral te focussen op meer algemene onderdelen welke ik vervolgens voor mijn volgende test kan gaan verwerken binnen mijn concept. Ik heb ervoor gekozen om met Roger te kijken naar kleuren en of het contrast van deze kleuren op een donkere achtergrond (waar Roger de voorkeur voor heeft) goed te zien zijn voor hem.  
 
 ## Testen voor het testen
