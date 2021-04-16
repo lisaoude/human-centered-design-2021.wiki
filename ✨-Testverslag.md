@@ -36,14 +36,13 @@
 
 ## Wat ga ik voor volgende week doen?
 - Prototype (nog zonder 'echte' content) maken met:
-  - [ ] Tabel
-  - [ ] Darkmode
-  - [ ] Felle kleuren voor contrast
-  - [ ] Content aan de zijkanten van het scherm (links)
-  - [ ] Grote teksten en knoppen
-  - [ ] Geheel te besturen met tab en screen reader 
+  - [x] Darkmode
+  - [x] Felle kleuren voor contrast
+  - [x] Content aan de zijkanten van het scherm (links)
+  - [x] Grote teksten en knoppen
+  - [x] Geheel te besturen met tab en screen reader 
 
 ---
 
 #### Volgende
-()[]
+[**Week 3** - 🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%232)
