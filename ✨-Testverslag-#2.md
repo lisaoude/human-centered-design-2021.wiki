@@ -43,7 +43,7 @@ Uit deze resultaten is op te maken dat een slecht of goed contrast volgens W3C n
 - Roger zou in de toekomst graag geheel overstappen naar geluid in plaats van beeld.
 - Het zou fijn zijn als dingen zijn opgesplitst in losse stukken, zodat Roger zelf beslist of de screenreader moet doorpraten of stoppen. 
 - SuperNova (screenreader) lijkt tab te overrulen. Pijltjes werken in dat geval wel.
-- Roger is verbonden bij de Macula verenging - deze website is eigenlijk heel ontoegankelijk voor mensen met Maculadegeneratie.
+- Roger is verbonden bij de Macula verenging - deze website is eigenlijk nog veel te ontoegankelijk voor mensen met Maculadegeneratie.
 
 </br>
 
