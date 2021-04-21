@@ -39,7 +39,7 @@ Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzicht
 ### Test Lisa
 - De donkere achtergrond vindt Roger sowieso al erg fijn, omdat hij hierdoor niet verblindt wordt zoals bij een standaard witte achtergrond.
 - Grijze tekst: Hoort zwart te zijn, maar valt grijs uit. Hierdoor is het redelijk zichtbaar.
-  - Dit komt door de Night Vision plugin die Roger sinds vorige week gebruikt.
+  - Dit komt door de Night Eye plugin die Roger sinds vorige week gebruikt.
 - Witte tekst: contrast is goed met de achtergrond. 
 - Blauw: contrast met achtergrond is goed te bekijken.
 - Rood: Idem als blauw
@@ -50,7 +50,7 @@ Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzicht
 - Fel blauw: Fel blauw is lastig, net zoals groen, maar is overzichtelijk.
 - Geel: Geel valt als bruin uit door de plugin.
 - Mint groen: Mintgroen is nog steeds leesbaar en goed betreft contrast.
-- Wanneer Roger de Night Vision uitzet, worden de kleuren beter zichtbaar. Deze gebruikt hij sinds afgelopen week standaard.
+- Wanneer Roger de Night Eye uitzet, worden de kleuren beter zichtbaar. Deze gebruikt hij sinds afgelopen week standaard.
 
 </br>
 
