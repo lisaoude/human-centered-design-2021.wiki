@@ -65,7 +65,7 @@ Uit deze resultaten is op te maken dat een slecht of goed contrast volgens W3C n
   - [ ] Content aan de zijkanten van het scherm (links)
   - [ ] Content op normale grootte - screenreader zoomt al in voor Roger
   - [ ] Kleuren die goed werken voor Roger
-  - [ ] Kleuren die ook goed te zien zijn met Night Vision plug in aan
+  - [ ] Kleuren die ook goed te zien zijn met Night Eye plug in aan
   - [ ] Geheel te besturen met tab en screenreader (pijltjes)
 
 ---
