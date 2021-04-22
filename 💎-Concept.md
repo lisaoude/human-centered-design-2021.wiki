@@ -7,10 +7,11 @@ Roger is aangesloten bij deze vereniging, welke is bedoeld voor mensen met dezel
 ---
 
 ## Requirement list
-- [ ] Content van de Macula vereniging
-- [ ] Darkmode
-- [ ] Content aan de zijkanten van het scherm (links)
-- [ ] Content op normale grootte - screenreader zoomt al in voor Roger
-- [ ] Kleuren die goed werken voor Roger
-- [ ] Kleuren die ook goed te zien zijn met Night Vision plug in aan
+- [x] Content van de Macula vereniging
+- [x] Darkmode
+- [x] Content aan de zijkanten van het scherm (links)
+- [x] Content op normale grootte - screenreader zoomt al in voor Roger
+- [x] Kleuren die goed werken voor Roger
+- [x] Kleuren die ook goed te zien zijn met Night Vision plug in aan
 - [ ] Geheel te besturen met tab en screenreader (pijltjes)
+  - Update na test 3: dit laatste punt blijft lastig ivm supernova
