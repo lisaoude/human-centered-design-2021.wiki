@@ -2,7 +2,7 @@
 
 </br>  
 
-#### Vorige
+#### Vorige  
 [**Week 2** - 💎 Concept V1](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%92%8E-Concept-V1)
 ---
 
