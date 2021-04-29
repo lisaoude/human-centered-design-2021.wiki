@@ -1,3 +1,12 @@
+[🏠 Home](https://github.com/lisaoude/human-centered-design-2021/wiki)  
+
+</br>  
+
+#### Vorige
+[✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag-%233)
+
+----
+
 ## Mijn concept
 Ik ga mijn prototype zo maken, dat er geen screenreader bij nodig is. Mijn prototype dient om te laten zien hoe een goede screenreader echt zou moeten werken - **de Screenreader 2.0**
 
