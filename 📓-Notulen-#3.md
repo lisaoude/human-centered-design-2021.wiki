@@ -13,7 +13,7 @@ Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzicht
 
 ---
 
-Algemeen
+## Algemeen
 Roger wilt overstappen naar een andere screenreader (FusionJaws)
 https://www.freedomscientific.com/products/software/fusion/ 
 Roger kan met toets combinaties zijn scherm nog meer inzoomen. Dit is alleen niet terug te zien op de screenshare 
@@ -22,7 +22,8 @@ Roger kan met toets combinaties zijn scherm nog meer inzoomen. Dit is alleen nie
 
 ---
 
-Test Lisa  
+## Testen
+### Test Lisa  
 - Is de rode knop (uitleg) duidelijk?
     - Uitleg zelf: 
       - Is te horen. Wordt als leuk bevonden.
@@ -55,7 +56,7 @@ Test Lisa
 
 ---
 
-Test Jordy
+### Test Jordy
 2 opties gemaakt, keuze A & B
 Verschil tussen A & B lijkt duidelijk te zijn voor Roger qua kleur & positionering
 Eerst A (op aanwijzing van Jordy)
@@ -75,7 +76,7 @@ Ook met klikken werkt het niet
 
 ---
 
-Test Jochem
+### Test Jochem
 Test: Navigeren naar ‘handleiding’ met toetsenbord
 Hij praat niet op focus (dat klopt, staat uit)
 Na klikken op enter werkt het wel
@@ -102,7 +103,7 @@ Roger klikt op de knop ‘lees het artikel voor’ en dit wordt ook uitgesproken
 
 ---
 
-Test Jelmer
+### Test Jelmer
 Jelmer geeft eerst wat uitleg over het concept aan Roger
 Toetsen lijken niet te werken, klikken werkt wel
 Het lijkt niet helemaal duidelijk te zijn voor Roger
@@ -121,7 +122,7 @@ Werken de kleuren voor aanduiding fijn? → De kleuren werken goed
 
 ---
 
-Test Max H
+### Test Max H
 Het downloaden & uploaden van de afbeelding gaat goed
 Na het uploaden komt er een error 
 
@@ -129,7 +130,7 @@ Na het uploaden komt er een error
 
 ---
 
-Test Max M
+### Test Max M
 Stelt Roger de vraag om naar het weer te gaan en te vertellen op welke dag het 6 graden is/wordt
 Roger navigeert naar weer
 Hij vertelt dat hij pictogrammen ziet 
@@ -155,7 +156,7 @@ Samen met het miniatuur verloopje rechts werkt het ook, dat maakt het duidelijk
 
 ---
 
-Test Sergio
+### Test Sergio
 De knop werkt fijn
 Alle kleuren doen het
 Roger probeert een de kleur geel, die staat er niet tussen dus die werkt niet
@@ -166,7 +167,7 @@ Misschien nog in een andere kleur aangezien hij soms meeblend in de achtergrondk
 
 ---
 
-Test Sam
+### Test Sam
 Minuten worden heel duidelijk uitgesproken
 Het werkt heel fijn met de scroll van de muis
 Roger merkt wel op dat het niet de stem van supernova is, deze praat er dus niet doorheen
@@ -175,7 +176,7 @@ Roger merkt wel op dat het niet de stem van supernova is, deze praat er dus niet
 
 ---
 
-Test Thom
+### Test Thom
 Met de D toets hoort Roger niets de eerste keer, de tweede keer wel
 Bij de navigatie hoort Roger niets, bij de tekst wel
 
@@ -183,7 +184,7 @@ Bij de navigatie hoort Roger niets, bij de tekst wel
 
 ---
 
-Test Inju
+### Test Inju
 Roger is erg enthousiast over de test op mobiel in plaats van op laptop
 Alles lijkt eigenlijk wel goed te werken?
 Voiceover staat in het Nederlands
