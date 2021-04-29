@@ -1,3 +1,27 @@
+[🏠 Home](https://github.com/lisaoude/human-centered-design-2021/wiki)  
+
+</br>  
+
+#### Vorige
+[🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%233)
+
+---
+
+Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzichten te verkrijgen, ook vanuit de testen van anderen. Tijdens mijn eigen test heeft Jochem genotuleerd, zodat ik zelf mijn gehele aandacht bij Roger en de test kon houden. Achteraf heb ik hier zelf nog het een en ander aan toegevoegd.
+
+</br>
+
+---
+
+Algemeen
+Roger wilt overstappen naar een andere screenreader (FusionJaws)
+https://www.freedomscientific.com/products/software/fusion/ 
+Roger kan met toets combinaties zijn scherm nog meer inzoomen. Dit is alleen niet terug te zien op de screenshare 
+
+</br>
+
+---
+
 Test Lisa  
 - Is de rode knop (uitleg) duidelijk?
     - Uitleg zelf: 
@@ -29,12 +53,7 @@ Test Lisa
 
 </br>
 
-Algemeen
-Roger wilt overstappen naar een andere screenreader (FusionJaws)
-https://www.freedomscientific.com/products/software/fusion/ 
-Roger kan met toets combinaties zijn scherm nog meer inzoomen. Dit is alleen niet terug te zien op de screenshare 
-
-</br>
+---
 
 Test Jordy
 2 opties gemaakt, keuze A & B
@@ -53,6 +72,8 @@ Er wordt niet gepraat, ook niet na drukken op enter
 Ook met klikken werkt het niet
 
 </br>
+
+---
 
 Test Jochem
 Test: Navigeren naar ‘handleiding’ met toetsenbord
@@ -79,6 +100,8 @@ Roger klikt op de knop ‘lees het artikel voor’ en dit wordt ook uitgesproken
 
 </br>
 
+---
+
 Test Jelmer
 Jelmer geeft eerst wat uitleg over het concept aan Roger
 Toetsen lijken niet te werken, klikken werkt wel
@@ -96,11 +119,15 @@ Werken de kleuren voor aanduiding fijn? → De kleuren werken goed
 
 </br>
 
+---
+
 Test Max H
 Het downloaden & uploaden van de afbeelding gaat goed
 Na het uploaden komt er een error 
 
 </br>
+
+---
 
 Test Max M
 Stelt Roger de vraag om naar het weer te gaan en te vertellen op welke dag het 6 graden is/wordt
@@ -126,6 +153,8 @@ Samen met het miniatuur verloopje rechts werkt het ook, dat maakt het duidelijk
 
 </br>
 
+---
+
 Test Sergio
 De knop werkt fijn
 Alle kleuren doen het
@@ -135,6 +164,8 @@ Misschien nog in een andere kleur aangezien hij soms meeblend in de achtergrondk
 
 </br>
 
+---
+
 Test Sam
 Minuten worden heel duidelijk uitgesproken
 Het werkt heel fijn met de scroll van de muis
@@ -142,13 +173,24 @@ Roger merkt wel op dat het niet de stem van supernova is, deze praat er dus niet
 
 </br>
 
+---
+
 Test Thom
 Met de D toets hoort Roger niets de eerste keer, de tweede keer wel
 Bij de navigatie hoort Roger niets, bij de tekst wel
 
 </br>
 
+---
+
 Test Inju
 Roger is erg enthousiast over de test op mobiel in plaats van op laptop
 Alles lijkt eigenlijk wel goed te werken?
 Voiceover staat in het Nederlands
+
+</br>
+
+---
+
+#### Volgende
+[✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag-%233)
