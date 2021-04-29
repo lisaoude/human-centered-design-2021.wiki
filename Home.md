@@ -14,7 +14,7 @@
 - [🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%232)
 - [📓 Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%93-Notulen-%232)
 - [✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag-%232)
-- [💎 Concept](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%92%8E-Concept)
+- [💎 Concept V1](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%92%8E-Concept-V1)
 
 </br>
 
@@ -24,4 +24,5 @@
 - [🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%233)
 - [📓 Notulen](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%93%93-Notulen-%233)
 - [✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag-%233)
+- [💎 Concept V2](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%92%8E-Concept-V2)
 
