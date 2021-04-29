@@ -71,4 +71,4 @@ Uit deze resultaten is op te maken dat een slecht of goed contrast volgens W3C n
 ---
 
 #### Volgende
-[💎 Concept V2](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%92%8E-Concept-V2)
+[💎 Concept V1](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%92%8E-Concept-V1)
