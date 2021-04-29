@@ -64,7 +64,7 @@
 - Hoe gebruik je een computer?
   - Screen reader?
   - Toetsenbord?
-    - Mix van beide. In eerste instantie werkte Roget met zijn toetsenbord. Hij wist niks van screen readers. Naderhand kwam hij in contact met Bartimeus. Toen is hij opeens een screenreader gaan gebruiken. De screenreader gaf best wel wat problemen bij de systemen van de overheid (beveiliging). Hij heeft nog 5 jaar op z’n oude niveau kunnen werken (met zoomen etc. vanuit de screen reader). In 2008 kwam hij erachter. Tot 2015 lukte het oude werk nog, samen met de screen reader Supernova, en daarbinnen de viewer, vergroting en toetsen combinatie waarmee je je scherm kan vergroten. Weinig overzicht daardoor (als je inzoomt). Windows Supernova. Voiceover Mac. Voor laten lezen. 
+    - Mix van beide. In eerste instantie werkte Roger met zijn toetsenbord. Hij wist niks van screen readers. Naderhand kwam hij in contact met Bartimeus. Toen is hij opeens een screenreader gaan gebruiken. De screenreader gaf best wel wat problemen bij de systemen van de overheid (beveiliging). Hij heeft nog 5 jaar op z’n oude niveau kunnen werken (met zoomen etc. vanuit de screen reader). In 2008 kwam hij erachter. Tot 2015 lukte het oude werk nog, samen met de screen reader Supernova, en daarbinnen de viewer, vergroting en toetsen combinatie waarmee je je scherm kan vergroten. Weinig overzicht daardoor (als je inzoomt). Windows Supernova. Voiceover Mac. Voor laten lezen. 
 
 </br>
 
