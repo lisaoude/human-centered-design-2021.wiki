@@ -1,3 +1,12 @@
+[🏠 Home](https://github.com/lisaoude/human-centered-design-2021/wiki)  
+
+</br>  
+
+#### Vorige
+[✨ Testverslag](https://github.com/lisaoude/human-centered-design-2021/wiki/%E2%9C%A8-Testverslag-%232)
+
+---
+
 ## Mijn concept
 Ik wil [de website van de Macula Vereniging](https://maculavereniging.nl/) zo gaan vormgeven dat deze geheel toegankelijk wordt voor Roger.  
 Roger is aangesloten bij deze vereniging, welke is bedoeld voor mensen met dezelfde oogaandoening als hij - Macula degeneratie. Roger is ook bezig met het verbeteren van deze website (ik weet verder niet op welke manier).
