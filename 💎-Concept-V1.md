@@ -15,3 +15,10 @@ Roger is aangesloten bij deze vereniging, welke is bedoeld voor mensen met dezel
 - [x] Kleuren die ook goed te zien zijn met Night Vision plug in aan
 - [ ] Geheel te besturen met tab en screenreader (pijltjes)
   - Update na test 3: dit laatste punt blijft lastig ivm supernova
+
+</br>
+
+---
+
+#### Volgende
+[**Week 3** - 🧪 Wat ga ik testen?](https://github.com/lisaoude/human-centered-design-2021/wiki/%F0%9F%A7%AA-Wat-ga-ik-testen%3F-%233)
