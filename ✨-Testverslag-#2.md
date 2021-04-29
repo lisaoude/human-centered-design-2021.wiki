@@ -34,7 +34,7 @@ Uit deze resultaten is op te maken dat een slecht of goed contrast volgens W3C n
 
 ### Algemeen
 - Alles op de computer van Roger is ontzettend ingezoomd door zijn screenreader die hij standaard gebruikt, waardoor de testen van sommigen haast niet te zien zijn. De graad waarop er wordt ingezoomd is te vergelijk met een 250% ingezoomde Chrome browser.
-- Roger's voorkeur gaat uit naar een toepassing gemaakt voor de laptop (Roger heeft zelf een Windows laptop)'.
+- Roger's voorkeur gaat uit naar een toepassing gemaakt voor de laptop (Roger heeft zelf een Windows laptop).
 - Roger wilt graag begrijpen hoe iets hoort te zijn, op de manier hoe het bedacht is. Hij wilt graag het geheel kunnen zien.
 - Roger zou graag iets van een inhoudsopgave of iets dergelijks hebben op een website, als overzicht van wat hij kan verwachten.
 - Roger zou graag willen weten hoe lang iets duurt om voor te lezen door zijn screenreader, dat is nu erg onduidelijk.
