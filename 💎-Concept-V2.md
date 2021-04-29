@@ -25,3 +25,5 @@ Als content gebruik ik [de website van de Macula Vereniging](https://maculaveren
 - [x] Kleuren die goed werken voor Roger
 - [x] Kleuren die ook goed te zien zijn met Night Vision plug in aan
 - [x] Geheel te besturen met toetsenbord (tab & enter)
+- [x] Zicht ter ondersteuning, maar absoluut niet noodzakelijk
+
