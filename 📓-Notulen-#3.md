@@ -15,7 +15,7 @@ Ik heb tijdens alle testen genotuleerd om op deze manier zoveel mogelijk inzicht
 
 ## Algemeen
 - Roger wilt overstappen naar een andere screenreader --> [FusionJaws](https://www.freedomscientific.com/products/software/fusion/)
-- Roger kan met toets combinaties zijn scherm nog meer inzoomen. Dit is alleen niet terug te zien op de screenshare 
+- Roger kan met toets combinaties zijn scherm nog meer inzoomen. Dit is alleen niet terug te zien op de screenshare.
 
 </br>
 
